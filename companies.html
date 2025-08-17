@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Companies - JobPortal</title>
+  <link rel="stylesheet" href="./Assets/css/companies.css">
+  <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+  <div class="logo"><a href="index.html"><img src="./Assets/images/img1.png" alt="img1" class="logoImg"></a></div>
+  <!-- Hamburger Menu -->
+  <div class="menu-btn" id="menu-btn">
+    ☰
+  </div>
+  <nav class="nav-links" id="nav-links">
+    <div class="close-btn" id="close-btn">✖</div>
+      <a href="index.html">Home</a>
+      <a href="job.html">Jobs</a>      
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Explore Top Hiring Companies</h1>
+    <p>Find the best companies that are actively hiring and match your career goals.</p>
+    <input type="text" id="companySearch" placeholder="Search companies...">
+    <button id="searchBtn">Search</button>
+  </section>
+
+  <!-- COMPANIES LIST -->
+  <section class="company-list">
+    <div class="company-grid" id="companyGrid"></div>
+    
+    <p id="noResults" class="hidden">❌ No companies found.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 CareersInsider. All rights reserved.</p>
+  </footer>
+
+  <script src="./Assets/js/companies.js"></script>
+  <script>
+  const menuBtn = document.getElementById('menu-btn');
+  const navLinks = document.getElementById('nav-links');
+  const closeBtn = document.getElementById('close-btn');
+
+  // Open menu
+  menuBtn.addEventListener('click', () => {
+    navLinks.classList.add('active');
+  });
+
+  // Close menu
+  closeBtn.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+  });
+
+  </script>
+</body>
+</html>

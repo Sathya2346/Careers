@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobFinder - Jobs</title>
+  <link rel="stylesheet" href="./Assets/css/job.css">
+  <link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="navbar">
+  <div class="logo"><a href="index.html"><img src="./Assets/images/img1.png" alt="img1" class="logoImg"></a></div>
+  <!-- Hamburger Menu -->
+  <div class="menu-btn" id="menu-btn">
+    ☰
+  </div>
+  <nav class="nav-links" id="nav-links">
+    <div class="close-btn" id="close-btn">✖</div>
+      <a href="index.html">Home</a>
+      <a href="companies.html">Companies</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+<!-- Filter Section -->
+<section class="filter-section">
+  <h1>Find Your Job</h1>
+  <div class="filters">
+    <input type="text" id="searchInput" placeholder="Search by job title...">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="IT">IT & Software</option>
+      <option value="Marketing">Marketing</option>
+      <option value="Finance">Finance</option>
+      <option value="Design">Design</option>
+    </select>
+  </div>
+</section>
+
+<!-- Jobs List -->
+<section class="jobs-list" id="jobsContainer">
+  <!-- Jobs will be rendered by JS -->
+</section>
+
+<!-- Overlay -->
+<div class="overlay" id="popupOverlay" style="display:none;">
+
+<!-- Application Form -->
+  <div class="form-container" id="applyForm">
+    <h2>Apply for <span id="formJobTitle"></span></h2>
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <input type="file" id="resume" placeholder="Drop Your Resume" accept=".pdf,.doc,.docx" required>
+    <button id="submitApplication" type="submit">Submit Application</button>
+  </div>
+
+  <!-- Confirmation Message -->
+  <div class="confirmation" id="confirmationBox">
+    <h3>✅ Application Submitted Successfully!</h3>
+    <p><strong>Job:</strong> <span id="jobTitle"></span></p>
+    <p><strong>Name:</strong> <span id="userName"></span></p>
+    <p><strong>Email:</strong> <span id="userEmail"></span></p>
+    <p><strong>Phone:</strong> <span id="userPhone"></span></p>
+    <p><strong>Resume:</strong> <a id="userResume" href="#" target="_blank">View Resume</a></p>
+  </div>
+</div>
+<!-- Footer -->
+<footer>
+  <p>© 2025 CareersInsider. All Rights Reserved.</p>
+</footer>
+
+<script src="./Assets/js/job.js"></script>
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+const navLinks = document.getElementById('nav-links');
+const closeBtn = document.getElementById('close-btn');
+
+// Open menu
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.add('active');
+});
+
+// Close menu
+closeBtn.addEventListener('click', () => {
+  navLinks.classList.remove('active');
+});
+
+</script>
+</body>
+</html>

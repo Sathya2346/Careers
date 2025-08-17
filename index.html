@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobFinder</title>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="./Assets/css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="navbar">
+  <div class="logo"><a href="index.html"><img src="./Assets/images/img1.png" alt="img1" class="logoImg"></a></div>
+  <!-- Hamburger Menu -->
+  <div class="menu-btn" id="menu-btn">
+    ☰
+  </div>
+  <nav class="nav-links" id="nav-links">
+    <div class="close-btn" id="close-btn">✖</div>
+    <a href="job.html">Jobs</a>
+    <a href="companies.html">Companies</a>
+    <a href="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1 data-aos="fade-right"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+      A career you love starts with a single step — take it here
+  </h1>
+  <p data-aos="fade-left"
+     data-aos-easing="linear"
+     data-aos-duration="1500">
+     Found thousands of jobs from top companies
+  </p>
+</section>
+<!-- How It Works -->
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>1. Search Jobs</h3>
+      <p>Use our advanced search to find jobs that match your skills and location preferences.</p>
+    </div>
+    <div class="step">
+      <h3>2. Apply Online</h3>
+      <p>Submit your application directly to top employers and recruiters.</p>
+    </div>
+    <div class="step">
+      <h3>3. Get Hired</h3>
+      <p>Follow up with recruiters and land your dream job faster than ever.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Latest Jobs -->
+<section class="latest-jobs">
+  <h2>Latest Job Openings</h2>
+  <div class="job-grid">
+    <div class="job-card">
+      <h3>Frontend Developer</h3>
+      <p class="company">Google • Bangalore</p>
+      <p class="desc">Build responsive and interactive UIs using React & modern web technologies.</p>
+      <button class="apply-btn"><a href="job.html">View Details</a></button>
+    </div>
+    <div class="job-card">
+      <h3>Digital Marketing Manager</h3>
+      <p class="company">Amazon • Remote</p>
+      <p class="desc">Lead SEO, SEM, and social media campaigns to grow the brand presence.</p>
+      <button class="apply-btn"><a href="job.html">View Details</a></button>
+    </div>
+    <div class="job-card">
+      <h3>Data Analyst</h3>
+      <p class="company">Microsoft • Hyderabad</p>
+      <p class="desc">Analyze and interpret complex data to help drive business decisions.</p>
+      <button class="apply-btn"><a href="job.html">View Details</a></button>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <h2>What Our Users Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <p>“JobFinder helped me land my first IT job within a month. Highly recommend!”</p>
+      <span>- Priya, Frontend Developer</span>
+    </div>
+    <div class="testimonial">
+      <p>“The search filters are amazing. Found exactly the role I wanted!”</p>
+      <span>- Arjun, Data Analyst</span>
+    </div>
+    <div class="testimonial">
+      <p>“Great platform with top companies posting daily. Love it!”</p>
+      <span>- Sneha, Marketing Executive</span>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section class="cta">
+  <h2>Ready to Start Your Career?</h2>
+  <p>Join thousands of job seekers who found their dream job with JobFinder.</p>
+  <a href="signup.html" class="cta-btn">Sign Up Free</a>
+</section>
+
+<!-- Featured Companies -->
+<section class="companies">
+  <h2>Featured Companies</h2>
+  <div class="company-logos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple">
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 CareersInsider. All Rights Reserved.</p>
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menu-btn');
+const navLinks = document.getElementById('nav-links');
+const closeBtn = document.getElementById('close-btn');
+
+// Open menu
+menuBtn.addEventListener('click', () => {
+  navLinks.classList.add('active');
+});
+
+// Close menu
+closeBtn.addEventListener('click', () => {
+  navLinks.classList.remove('active');
+});
+
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
